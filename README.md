@@ -1,5 +1,4 @@
 # YOLOv8-BYTE
-# YOLOv8-BYTE
 
 **YOLOv8-BYTE: Ship tracking algorithm using short-time sequence SAR images for disaster response leveraging GeoAI**
 
